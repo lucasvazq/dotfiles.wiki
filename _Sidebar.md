@@ -1,6 +1,6 @@
 Keybinds
 
-  ![Keyboard layout](https://github.com/lucasvazq/dotfiles/blob/master/docs/keyboard_layout.png)
+[Keyboard layout](https://github.com/lucasvazq/dotfiles/blob/master/docs/keyboard_layout.png)
 
 - [VSCode keybinds](https://github.com/lucasvazq/dotfiles/wiki/VSCode-keybinds)
 - [tmux keybinds](https://github.com/lucasvazq/dotfiles/wiki/tmux-keybinds)
