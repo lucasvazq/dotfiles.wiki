@@ -1,4 +1,4 @@
-# [Index](https://github.com/lucasvazq/dotfiles/wiki/Index)
+# [Home](https://github.com/lucasvazq/dotfiles/wiki)
 
 ### Keybinds
 [Keyboard layout](https://github.com/lucasvazq/dotfiles/blob/master/docs/keyboard_layout.png)
