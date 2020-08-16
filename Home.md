@@ -3,15 +3,14 @@ I leave at hand this wiki that helps to know the customized keyboard shortcuts u
 
 ## Keybinds
 
-A custom layout has been defined for interaction with VSCode, tmux and i3.
-The keyboard shortcuts were configured so that it can be used when possible.
+A custom layout for this ship.
 
-![Keyboard layout](./keyboard_layout.png)
+![Keyboard layout](https://github.com/lucasvazq/dotfiles/blob/master/docs/keyboard_layout.png)
 
-- [VSCode keybinds](./VSCode_keybinds.md)
-- [tmux keybinds](./tmux_keybinds.md)
-- [i3wm keybinds](./i3wm_keybinds.md)
+- [VSCode keybinds](https://github.com/lucasvazq/dotfiles/wiki/VSCode-keybinds)
+- [tmux keybinds](https://github.com/lucasvazq/dotfiles/wiki/tmux-keybinds)
+- [i3wm keybinds](https://github.com/lucasvazq/dotfiles/wiki/i3-keybinds)
 
-## Terminal functions
+## Shell functions
 
-- [Terminal functions](./terminal_functions.md)
+- [Shell functions](https://github.com/lucasvazq/dotfiles/wiki/Shell-functions)
