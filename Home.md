@@ -3,9 +3,17 @@ I leave at hand this wiki that helps to know the customized keyboard shortcuts u
 
 ## Keybinds
 
-A custom layout for this ship.
+<span align="center">
 
-![Keyboard layout](https://github.com/lucasvazq/dotfiles/blob/master/docs/keyboard_layout.png)
+  ![Keyboard layout](https://github.com/lucasvazq/dotfiles/blob/master/docs/keyboard_layout.png)
+
+</span>
+
+<span align="right">
+
+  _\~ A custom layout for this ship._
+
+</span>
 
 - [VSCode keybinds](https://github.com/lucasvazq/dotfiles/wiki/VSCode-keybinds)
 - [tmux keybinds](https://github.com/lucasvazq/dotfiles/wiki/tmux-keybinds)
