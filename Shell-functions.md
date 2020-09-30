@@ -70,6 +70,7 @@ Deactivate the present Python environment if any.
 ```yaml
 - dd
 Use the default Deno version.
+
 - nd
 Use the default NodeJS version.
 ```
